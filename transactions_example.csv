@@ -1,0 +1,11 @@
+TransactionID,Amount,Time,Location,Merchant,IsFraud
+1,120.5,2025-08-20 10:15:00,Mexico City,Supermarket,0
+2,2500.0,2025-08-20 11:30:00,Monterrey,Electronics,1
+3,15.75,2025-08-20 12:05:00,Guadalajara,Cafe,0
+4,430.0,2025-08-20 13:45:00,Mexico City,Clothing,0
+5,980.0,2025-08-20 14:20:00,Cancun,Travel,1
+6,60.0,2025-08-20 15:10:00,Monterrey,Restaurant,0
+7,1250.0,2025-08-20 16:00:00,Guadalajara,Electronics,1
+8,20.5,2025-08-20 16:30:00,Mexico City,Cafe,0
+9,75.0,2025-08-20 17:05:00,Monterrey,Clothing,0
+10,1500.0,2025-08-20 18:00:00,Cancun,Travel,1
