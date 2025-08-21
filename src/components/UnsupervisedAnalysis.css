@@ -1,0 +1,29 @@
+.unsupervised-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(145deg, #f0f4f8, #d9e2ec);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.unsupervised-container button {
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  background-color: #2a5298;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.unsupervised-container button:hover {
+  background-color: #f9c74f;
+  color: #222;
+  transform: scale(1.05);
+}
